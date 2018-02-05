@@ -1,0 +1,5 @@
+Welcome to the cl-charms wiki!
+
+We'll add here some links to tutorials and projects using cl-charms.
+
+* http://turtleware.eu/posts/cl-charms-crash-course.html - a crash course on cl-charms while writing a new McClim backend.
