@@ -4,3 +4,4 @@ We'll add here some links to tutorials and projects using cl-charms.
 
 * https://github.com/cxxxr/lem - a Common Lisp IDE 
 * http://turtleware.eu/posts/cl-charms-crash-course.html - a crash course on cl-charms while writing a new McClim backend.
+* https://github.com/ex7763/cl-charms-example/blob/master/snake/main.lisp - the snake and Conway's Game of Life games.
